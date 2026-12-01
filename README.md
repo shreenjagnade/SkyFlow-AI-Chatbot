@@ -43,11 +43,9 @@ Experience the live project here:
 
 🔗 https://skyflow-ai2006.netlify.app/
 
-## Screenshots.docx
+I## 📸 Project Screenshots
 
-Here are some screenshots of my project:
-
-![SkyFlow AI Screenshot](screenshots/Screenshots.docx)
+![SkyFlow AI Homepage](homepage.png)
 
 ## 👩‍💻 Developed By
 
