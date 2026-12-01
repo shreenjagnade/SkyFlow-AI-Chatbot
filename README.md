@@ -37,3 +37,20 @@ No package installation is needed. Internet is only used to load the optional Go
 
 ## Suggested next step for a more research-oriented version
 Add a Python backend (Flask/FastAPI), a real intent classifier trained on labelled example utterances, a FAQ knowledge base, and a database for demo bookings. Evaluate it using a small test set and report intent accuracy, precision, recall and a confusion matrix.
+## 🌐 Live Demo
+
+Experience the live project here:
+
+🔗 https://skyflow-ai2006.netlify.app/
+
+## Screenshots.docx
+
+Here are some screenshots of my project:
+
+![SkyFlow AI Screenshot](screenshots/Screenshots.docx)
+
+## 👩‍💻 Developed By
+
+**Shreen Dhananjay Jagnade**
+
+Third Year BCA Student | Aspiring Cybersecurity Professional
