@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LBGL4K8Z35"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LBGL4K8Z35');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyFlow AI — Flight Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">✦</span><span>skyflow<span class="brand-ai"> AI</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" data-view="assistant"><span>◈</span> AI Assistant</button>
+      <button class="nav-item" data-view="flights"><span>✈</span> Explore flights</button>
+      <button class="nav-item" data-view="bookings"><span>▤</span> My bookings</button>
+      <div class="side-label second">QUICK SUPPORT</div>
+      <button class="quick-link" data-prompt="What is the baggage allowance?"><span class="quick-icon">▣</span><span>Baggage rules</span><span class="chev">↗</span></button>
+      <button class="quick-link" data-prompt="How can I cancel my flight and get a refund?"><span class="quick-icon">↺</span><span>Cancel & refund</span><span class="chev">↗</span></button>
+      <button class="quick-link" data-prompt="How do I check in online?"><span class="quick-icon">☑</span><span>Online check-in</span><span class="chev">↗</span></button>
+      <div class="sidebar-bottom">
+        <div class="online-dot"></div>
+        <div><strong>Support online</strong><small>Here to help, 24/7</small></div>
+        <span class="status-pulse"></span>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="crumb">Workspace <span>/</span> <strong id="topTitle">AI Assistant</strong></div>
+        <div class="top-actions"><span class="demo-pill"><i></i> DEMO ENVIRONMENT</span><button class="avatar" title="Demo profile">SJ</button></div>
+      </header>
+
+      <section id="assistantView" class="view active-view">
+        <div class="hero-row">
+          <div>
+            <div class="eyebrow"><span class="sparkle">✦</span> YOUR PERSONAL TRAVEL COPILOT</div>
+            <h1>Where can we take<br><span>you today?</span></h1>
+            <p class="hero-copy">Ask naturally. Travel confidently. Your flight support, powered by NLP.</p>
+          </div>
+          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="plane">✈</div><div class="art-star star-one">✦</div><div class="art-star star-two">✧</div><div class="art-glow"></div></div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card"><div class="stat-icon purple">✦</div><div><span>SMART ASSISTANT</span><strong>Natural language</strong><small>Understands your request</small></div></div>
+          <div class="stat-card"><div class="stat-icon blue">↗</div><div><span>FLIGHT DISCOVERY</span><strong>Compare options</strong><small>Find a flight that fits</small></div></div>
+          <div class="stat-card"><div class="stat-icon mint">◷</div><div><span>ALWAYS AVAILABLE</span><strong>24/7 support</strong><small>Help whenever you need</small></div></div>
+        </div>
+
+        <div class="chat-panel">
+          <div class="chat-head"><div class="bot-avatar">✦</div><div class="chat-head-copy"><strong>SkyFlow Assistant</strong><span><i class="green-dot"></i> Online · Ready to help</span></div><button class="icon-btn" id="clearChat" title="Clear conversation">↻</button></div>
+          <div id="chatMessages" class="chat-messages" aria-live="polite">
+            <div class="message bot-message">
+              <div class="message-avatar">✦</div><div class="message-body"><div class="message-name">SkyFlow AI <span>NOW</span></div><div class="bubble">Hi there! 👋 I’m your SkyFlow travel assistant. I can help you search flights, check flight status, understand baggage rules, or manage a booking.<br><br>What can I help you with today?</div><div class="message-time">Your travel journey starts here</div></div>
+            </div>
+          </div>
+          <div class="suggestion-area"><span class="suggestion-label">TRY ASKING</span><div class="suggestions">
+            <button class="suggestion" data-prompt="Find flights from Mumbai to Delhi under 5000">✈ Find a flight</button>
+            <button class="suggestion" data-prompt="Check flight status for AI202">◷ Flight status</button>
+            <button class="suggestion" data-prompt="What is the baggage allowance?">▣ Baggage rules</button>
+            <button class="suggestion" data-prompt="I want to cancel my booking">↺ Cancellation</button>
+          </div></div>
+          <form id="chatForm" class="chat-input-wrap"><button type="button" id="voiceBtn" class="voice-btn" title="Speak (if supported)">♩</button><input id="userInput" autocomplete="off" placeholder="Ask anything about your flight..." aria-label="Your message"><button class="send-btn" type="submit">Send <span>➤</span></button></form>
+          <div class="input-foot"><span>✧ Powered by NLP intent detection</span><span>Demo uses sample flight data</span></div>
+        </div>
+        <div id="nlpPanel" class="nlp-panel"><div class="nlp-title"><span class="mini-spark">✦</span><div><strong>NLP insight panel</strong><small>Live analysis of the latest message</small></div><span class="live-tag">LIVE</span></div><div class="nlp-content"><div><span>DETECTED INTENT</span><strong id="intentValue">greeting</strong></div><div><span>CONFIDENCE</span><strong id="confidenceValue">98%</strong></div><div><span>ENTITIES EXTRACTED</span><strong id="entitiesValue">None yet</strong></div><div><span>SENTIMENT</span><strong id="sentimentValue">Positive</strong></div></div></div>
+      </section>
+
+      <section id="flightsView" class="view">
+        <div class="page-heading"><div class="eyebrow">FLIGHT DISCOVERY</div><h1>Explore <span>flights.</span></h1><p>Search our sample flight inventory and compare options.</p></div>
+        <div class="search-card"><div class="search-field"><label>FROM</label><select id="fromCity"><option>Mumbai</option><option>Delhi</option><option>Bengaluru</option><option>Hyderabad</option><option>Pune</option><option>Chennai</option><option>Kolkata</option></select></div><button id="swapCities" class="swap-btn" title="Swap cities">⇄</button><div class="search-field"><label>TO</label><select id="toCity"><option>Delhi</option><option>Mumbai</option><option>Bengaluru</option><option>Hyderabad</option><option>Pune</option><option>Chennai</option><option>Kolkata</option></select></div><div class="search-field"><label>TRAVEL DATE</label><input id="travelDate" type="date"></div><button id="searchFlights" class="primary-btn">Search flights ↗</button></div>
+        <div class="results-header"><div><h2>Available flights</h2><p>Illustrative results for your college project</p></div><span id="flightCount" class="result-count">4 options</span></div>
+        <div id="flightResults" class="flight-list"></div>
+      </section>
+
+      <section id="bookingsView" class="view">
+        <div class="page-heading"><div class="eyebrow">TRIP MANAGEMENT</div><h1>Your <span>journeys.</span></h1><p>View demo reservations created in this session.</p></div>
+        <div id="bookingList" class="booking-list"></div>
+      </section>
+
+      <footer class="footer"><span>✦ SKYFLOW AI</span><span>Student project · NLP-based customer support chatbot</span><span>Flight data is simulated for demonstration</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
